@@ -1,3 +1,5 @@
+
+
 # Juniorad
 
 Juniorad is a private job tracker for junior developers. Paste a listing, see how its technologies line up with your profile, then decide whether to apply, wait, or skip. The match runs on your phone. Supabase stores the account, the listing, and your own notes about companies.
